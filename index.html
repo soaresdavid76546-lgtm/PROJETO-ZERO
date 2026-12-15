@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#142b3a">
+  <title>PROJETO ZERO BR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading">Carregando PROJETO ZERO...</div>
+  <div id="hud">
+    <div class="topbar">
+      <div class="brand">PROJETO <b>ZERO</b></div>
+      <div id="connection" class="pill">MODO TREINO</div>
+    </div>
+    <div class="stats"><span id="health">VIDA 100</span><span id="players">JOGADORES 1/20</span></div>
+    <div id="hint">Arraste a tela para olhar • Use o controle para andar</div>
+    <div id="crosshair">＋</div>
+    <div id="toast"></div>
+    <div id="mobile">
+      <div id="stickArea"><div id="stick"></div></div>
+      <div id="actions">
+        <button id="aimBtn">MIRA<br><small>AUXÍLIO ON</small></button>
+        <button id="jumpBtn">PULAR</button>
+      </div>
+    </div>
+    <div id="desktopHelp">WASD: mover • Espaço: pular • Mouse: olhar • Clique: travar cursor</div>
+    <button id="menuBtn">MENU</button>
+  </div>
+  <div id="menu" class="overlay">
+    <div class="panel">
+      <div class="logo">PROJETO <strong>ZERO</strong></div>
+      <p>Battle Royale • Cartoon 3D • Terceira pessoa</p>
+      <label for="nickname">Seu apelido</label>
+      <input id="nickname" maxlength="16" value="Jogador">
+      <label for="serverUrl">Servidor online (opcional)</label>
+      <input id="serverUrl" placeholder="https://seu-servidor.onrender.com">
+      <button id="playBtn" class="primary">JOGAR AGORA</button>
+      <p class="small">Sem servidor configurado, você entra no modo treino offline.</p>
+      <p class="small">Protótipo inicial: cenário, movimentação, alvos de treino e conexão multiplayer experimental.</p>
+    </div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
